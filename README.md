@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Sitraka Heritiana
 
-<!--
-**sitrakaheritiana/sitrakaheritiana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur **Full-Stack Junior**, motivé et impliqué, avec une base solide en développement d’applications web côté frontend et backend, et une forte capacité d’apprentissage.
 
-Here are some ideas to get you started:
+## 🎯 Objectif professionnel
+Intégrer un poste de **Développeur Full-Stack Junior** afin de participer au développement d’applications complètes, renforcer mes compétences techniques et évoluer au sein d’une équipe expérimentée.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Activité actuelle
+- Développement d’applications web full-stack
+- Conception et implémentation de fonctionnalités frontend et backend
+- Manipulation de bases de données relationnelles
+- Utilisation de Git pour le suivi et la collaboration sur les projets
+
+## 🛠 Compétences techniques
+- Langages : PHP, Java, Python, TypeScript
+- Frontend : Nuxt.js
+- Backend : APIs REST
+- Bases de données : SQL
+- Outils : Git, GitHub
+
+## 📫 Contact
+- GitHub : https://github.com/sitrakaheritiana
+- Email: sitrakaheritianaramamonjisoa@gmail.com
