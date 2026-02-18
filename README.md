@@ -12,8 +12,8 @@ Intégrer un poste de **Développeur Full-Stack Junior** afin de participer au d
 - Utilisation de Git pour le suivi et la collaboration sur les projets
 
 ## 🛠 Compétences techniques
-- Langages : PHP, Java, Python, TypeScript
-- Frontend : Nuxt.js
+- Langages : PHP, Java, Python, TypeScript, Golang
+- Frontend : Nuxt.js, Flask, Django, Laravel, Symfony
 - Backend : APIs REST
 - Bases de données : SQL
 - Outils : Git, GitHub
